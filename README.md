@@ -1,2 +1,11 @@
-# Computer_and_Society
-ENGG3250/CSCI3250 Computers and Society coursework: group presentation+case studies+industry reflection.
+# CSCI3250 — Computers and Society Coursework
+
+Coursework submitted for **CSCI3250 Computers and Society**, Spring 2026.
+
+## Contents
+
+| Deliverable | Topic | Files |
+|-------------|-------|-------|
+| Group Presentation | Autonomous Vehicles | `presentation/` |
+| Case Studies | Flood Prediction; Virtual Neighbor Chatbot for the Elderly | `case-studies/` |
+| Industry Reflection | AI in Education | `reflection/` |
