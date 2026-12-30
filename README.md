@@ -4,8 +4,8 @@ Coursework submitted for **CSCI3250 Computers and Society**, Spring 2026.
 
 ## Contents
 
-| Deliverable | Topic | Files |
-|-------------|-------|-------|
+| Deliverable | Topic | 
+|-------------|-------|
 | Group Presentation | Autonomous Vehicles | 
 | Case Studies | Flood Prediction; Virtual Neighbor Chatbot for the Elderly | 
 | Industry Reflection | AI in Education | 
